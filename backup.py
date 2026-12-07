@@ -156,5 +156,5 @@ if __name__ == "__main__":
         print(error, file=sys.stderr)
         sys.exit(1)
 
-    #backup_postgres_db(settings)
-    backup_postgres_db_full(settings)
+    backup_postgres_db(settings)
+    #backup_postgres_db_full(settings)
